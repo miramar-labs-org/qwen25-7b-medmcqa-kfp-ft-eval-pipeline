@@ -1,5 +1,7 @@
 # qwen25-7b-medmcqa-kfp-ft-eval-pipeline
 
+**Qwen2.5-7B LoRA fine-tune on MedMCQA: accuracy 0.64 → 0.75 (+11 pts) with safety held at 4.95/5, behind eval and safety ship gates.**
+
 [![Open in JupyterLab](https://img.shields.io/badge/Open%20in-JupyterLab-F37626?logo=jupyter&logoColor=white)](http://localhost:8888/lab/tree/git-miramar-labs-org/projects/qwen25-7b-medmcqa-kfp-ft-eval-pipeline/notebook.ipynb)  [![last run](https://img.shields.io/badge/last%20run-run--001%20PASS-brightgreen)](runs/RUNS.md)
 
 | | |
